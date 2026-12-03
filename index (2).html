@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>[Nama Brand] - Produk Minuman</title>
+<style>
+  :root { --utama:#0f5c4d; --aksen:#d96a1d; --latar:#fff8ee; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { font-family:system-ui, Arial, sans-serif; color:#222; line-height:1.6; background:#fff; }
+  header { position:sticky; top:0; background:var(--utama); color:#fff; display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; padding:14px 6%; }
+  nav a { color:#fff; text-decoration:none; margin-right:16px; }
+  .hero { background:var(--utama); color:#fff; text-align:center; padding:90px 6%; }
+  .hero h1 { font-size:clamp(2rem, 5vw, 3rem); line-height:1.2; }
+  .tombol { display:inline-block; margin-top:24px; background:var(--aksen); color:#fff; padding:12px 28px; border-radius:6px; text-decoration:none; }
+  section { padding:60px 6%; scroll-margin-top:60px; }
+  section:nth-of-type(odd) { background:var(--latar); }
+  h2 { color:var(--utama); margin-bottom:20px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(230px, 1fr)); gap:20px; }
+  .kartu { background:#fff; border:1px solid #ddd; border-top:4px solid var(--aksen); border-radius:8px; padding:20px; }
+  footer { background:var(--utama); color:#fff; text-align:center; padding:20px; }
+</style>
+</head>
+<body>
+
+<header>
+  <strong>[Nama Brand]</strong>
+  <nav>
+    <a href="#tentang">Tentang</a>
+    <a href="#visi">Visi &amp; Misi</a>
+    <a href="#produk">Produk</a>
+    <a href="#kontak">Kontak</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>Segarnya Setiap Tegukan</h1>
+  <p>Minuman segar untuk menemani harimu</p>
+  <a class="tombol" href="#kontak">Hubungi Kami</a>
+</div>
+
+<main>
+  <section id="tentang">
+    <h2>Tentang Kami</h2>
+    <p>[Nama Brand] berdiri sejak [tahun] dan bergerak di bidang produksi minuman. [Ceritakan singkat latar belakang brand.]</p>
+  </section>
+
+  <section id="visi">
+    <h2>Visi &amp; Misi</h2>
+    <div class="grid">
+      <div class="kartu"><h3>Visi</h3><p>Menjadi brand minuman pilihan yang dipercaya masyarakat.</p></div>
+      <div class="kartu"><h3>Misi</h3><ul style="padding-left:20px"><li>Menggunakan bahan yang berkualitas</li><li>Menjaga kebersihan dalam proses produksi</li><li>Terus berinovasi menghadirkan rasa baru</li></ul></div>
+    </div>
+  </section>
+
+  <section id="produk">
+    <h2>Produk Kami</h2>
+    <div class="grid">
+      <div class="kartu"><h3>Matcha Latte</h3><p>Matcha dan susu dengan rasa lembut dan creamy.<br><strong>Rp[harga]</strong></p></div>
+      <div class="kartu"><h3>Es Teh Lemon</h3><p>Teh pilihan dengan perasan lemon yang menyegarkan.<br><strong>Rp[harga]</strong></p></div>
+      <div class="kartu"><h3>Kopi Susu Gula Aren</h3><p>Perpaduan kopi, susu, dan manisnya gula aren.<br><strong>Rp[harga]</strong></p></div>
+      <div class="kartu"><h3>Jus Mangga</h3><p>Jus mangga dengan rasa manis dan segar.<br><strong>Rp[harga]</strong></p></div>
+    </div>
+  </section>
+
+  <section id="kontak">
+    <h2>Kontak</h2>
+    <p>Alamat: [Alamat lengkap]</p>
+    <p>Email: [Email brand]</p>
+    <p>Telepon/WhatsApp: [Nomor]</p>
+  </section>
+</main>
+
+<footer>&copy; 2026 [Nama Brand]</footer>
+
+</body>
+</html>
